@@ -18,7 +18,7 @@ char    *fill_read(int fd, char *buffer)
             p = NULL;
             if (readed == -1)
             {
-                free(buffer);\
+                free(buffer);
                 buffer = NULL;
                 return (NULL);
             }
@@ -82,4 +82,5 @@ char    *get_next_line(int fd)
         return (NULL);
     buffer = extrat_reminder(buffer);
     return (line);
+
 }
